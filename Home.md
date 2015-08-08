@@ -1,7 +1,4 @@
-Welcome to the googlesites-admin-automation wiki!
-
-
-1. 環境構築にてインストールしたモジュール
+### 環境構築にてインストールしたモジュール
  * selenium-standalone  
 npm install selenium-standalone -g  
 selenium-standalone install  
@@ -17,3 +14,5 @@ npm install -g coffee-script
 coffee gclassExec.coffee  
 にて、.coffeeのコンパイル・実行をする。  
 
+### 作業メモ
+* まずはJavaScriptにで作成し、CoffeeScriptへの対応は後ほど検討する。
