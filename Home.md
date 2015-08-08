@@ -16,3 +16,4 @@ coffee gclassExec.coffee
 
 ### 作業メモ
 * まずはJavaScriptにで作成し、CoffeeScriptへの対応は後ほど検討する。
+* JSDocは、日本語も含まれているし不十分と思われるので、後ほど見直す。
